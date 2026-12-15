@@ -12,10 +12,14 @@
 
 用 MetaMask 或 Foundry 准备一个专用测试账户，从 [Sepolia 水龙头](https://ethereum.org/developers/docs/networks/#sepolia)领少量测试 ETH 支付 gas。领不到可以联系 sage。不要使用 Anvil 的公开私钥，也不要把私钥或助记词交给 AI。
 
-| 地址 | 用途 |
-| --- | --- |
-| B | Lab 1 的指定接收地址 [`0x22C20845Cc25612d6daBDDd6274627f9749006c6`](https://sepolia.etherscan.io/address/0x22C20845Cc25612d6daBDDd6274627f9749006c6) |
-| V | Lab 2 的 Treasury 合约 [`0x89a4A2E316139b67C7C458A1eF5B924a948c6E0B`](https://sepolia.etherscan.io/address/0x89a4A2E316139b67C7C458A1eF5B924a948c6E0B#code) |
+为了方便后面的说明，我们用 A、B、T 和 V 表示下面四个地址。每位同学的 A 和 T 各不相同，B 和 V 则由大家共用。
+
+| 符号 | 含义 | 地址 |
+| --- | --- | --- |
+| A | 你本周使用的测试账户 | 你的测试钱包地址 |
+| B | 本次共学指定的代币接收地址 | [`0x22C20845Cc25612d6daBDDd6274627f9749006c6`](https://sepolia.etherscan.io/address/0x22C20845Cc25612d6daBDDd6274627f9749006c6) |
+| T | 你在 Lab 1 中部署的 ERC-20 代币合约 | 部署后从交易回执中获取的合约地址 |
+| V | 大家共用的 PKUBA Treasury 合约 | [`0x89a4A2E316139b67C7C458A1eF5B924a948c6E0B`](https://sepolia.etherscan.io/address/0x89a4A2E316139b67C7C458A1eF5B924a948c6E0B#code) |
 
 ## Lab 1｜发行并转移你的 ERC-20 代币
 
